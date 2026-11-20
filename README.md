@@ -14,6 +14,8 @@
 [Boot.dev Learn Git certificate](https://www.boot.dev/certificates/9915f80d-92e6-4dfd-a9af-e214341994f4)
 
 [Boot.dev Learn Object Oriented Programming in Python certificate](https://www.boot.dev/certificates/6c6cbaeb-8f36-416c-9e7f-e2f82df6917f)
+
+[Boot.dev Build Asteroids using Python and Pygame certificate](https://www.boot.dev/certificates/aa56c15d-22f6-4196-bd34-ec5d5ae8cc11)
 <!--
 **isobel78/isobel78** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
